@@ -15,9 +15,11 @@
 
 | 분야 | 기술 |
 | --- | --- |
-| Language | <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> |
-| Backend | <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> |
-| Database | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> |
+| Language | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> |
+| Backend | <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"> |
+| Mobile | <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"> |
+| Database | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> |
+| AI · LLM | <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"> |
 | DevOps | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> |
 
 ### Tools
@@ -34,9 +36,8 @@
 | 프로젝트 | 소개 | 구분 · 역할 | 기술 |
 | --- | --- | --- | --- |
 | [같이살림](https://github.com/GachiSallim-UMC/backend) | 집안일, 공동 지출 정산, 공용 물품을 관리하는 공동생활 서비스 | UMC 10기 · 10명 팀, 백엔드 4명 중 1명 | NestJS, Prisma, PostgreSQL |
-| [Dailift](https://github.com/dohun1214/dailift) | 운동·식단 기록 앱과 오프라인 동기화 서버. [App Store](https://apps.apple.com/app/id6816855441) 출시 후 운영 중 | 개인 프로젝트 · 1인 개발 | React Native, PostgreSQL |
-| [StockMate AI](https://github.com/DMU-StockMate/stockmate-ai) | 뉴스·공시를 근거로 답하는 주식 투자 학습 서비스의 AI 서버 | 졸업작품 · 3명 팀, AI 서버 담당 · 캡스톤디자인 경진대회 우수상 | FastAPI, LangChain, Qdrant |
-| [RoomLens](https://github.com/dohun1214/roomlens) | 방을 3D로 복원해 실제 치수로 가구를 배치해 보는 웹 서비스 | 개인 프로젝트 · 1인 개발 | Next.js, Three.js |
+| [Dailift](https://github.com/dohun1214/dailift) | 운동·식단 기록 앱과 오프라인 동기화 서버. [App Store](https://apps.apple.com/app/id6816855441) 출시, 1.1.0 업데이트 | 개인 프로젝트 · 1인 개발 | React Native, Expo, Supabase(PostgreSQL) |
+| [StockMate AI](https://github.com/DMU-StockMate/stockmate-ai) | 뉴스·공시를 근거로 답하는 주식 투자 학습 서비스의 AI 서버 | 졸업작품 · 3명 팀, AI 서버 담당 · 캡스톤디자인 경진대회 우수상 | FastAPI, LangChain, vLLM, Qdrant |
 
 ### Awards
 
